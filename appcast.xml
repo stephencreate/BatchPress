@@ -27,7 +27,7 @@
                 </ul>
             ]]></description>
             <enclosure
-                url="https://github.com/stephencreate/batchpress-releases/releases/download/v6.1/BatchPress_v6.1.dmg"
+                url="https://github.com/stephencreate/BatchPress/releases/download/v6.1/BatchPress_v6.1.dmg"
                 sparkle:version="610"
                 sparkle:shortVersionString="6.1"
                 type="application/octet-stream"
