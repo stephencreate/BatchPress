@@ -1,0 +1,222 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" xmlns:dc="http://purl.org/dc/elements/1.1/">
+    <channel>
+        <title>BatchPress Updates</title>
+        <link>https://raw.githubusercontent.com/stephencreate/BatchPress/main/appcast.xml</link>
+        <description>BatchPress update feed</description>
+        <language>en</language>
+
+        <!-- VERSION 6.1 - current release -->
+        <item>
+            <title>BatchPress 6.1</title>
+            <sparkle:releaseNotesLink>https://batchpress.carrd.co</sparkle:releaseNotesLink>
+            <pubDate>Thu, 04 Dec 2026 00:00:00 +0000</pubDate>
+            <sparkle:version>610</sparkle:version>
+            <sparkle:shortVersionString>6.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+                <h3>What's new in 6.1</h3>
+                <ul>
+                    <li>New Liquid Glass logo — frosted glass BP monogram icon with deep orange accent ring, matching the StudioApps visual language</li>
+                    <li>Full UI overhaul — deeper glass card depth with top-edge highlights, inner glow on accent elements, richer background gradient</li>
+                    <li>Cleaner header layout — icon lockup replaces bare text wordmark across main window, licence window, and watch panel</li>
+                    <li>File list rows — tighter design, more pronounced glass depth, cleaner orange badge treatment</li>
+                    <li>Format selector — arrow updated to → for a cleaner look</li>
+                    <li>BatchPress.command — new terminal shortcut for build, release, GitHub push, and licence key generation</li>
+                    <li>Fixed CFBundleVersion mismatch in build.sh (was incorrectly reporting 580)</li>
+                </ul>
+            ]]></description>
+            <enclosure
+                url="https://github.com/stephencreate/batchpress-releases/releases/download/v6.1/BatchPress_v6.1.dmg"
+                sparkle:version="610"
+                sparkle:shortVersionString="6.1"
+                type="application/octet-stream"
+                sparkle:edSignature="PLACEHOLDER_SIGN_v61"
+                length="0"/>
+        </item>
+
+        <!-- VERSION 6.0 - previous release -->
+        <item>
+            <title>BatchPress 6.0</title>
+            <sparkle:releaseNotesLink>https://batchpress.carrd.co</sparkle:releaseNotesLink>
+            <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+            <sparkle:version>600</sparkle:version>
+            <sparkle:shortVersionString>6.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+                <h3>What's new in 6.0</h3>
+                <ul>
+                    <li>Fixed trial-expired users being able to dismiss the licence window and continue using the app — the app is now fully locked after the trial ends until a licence key is entered</li>
+                    <li>Fixed EPS → PNG/JPEG exports hanging and leaving a temporary file in the output folder</li>
+                    <li>Fixed muddy colours on EPS → PNG/JPEG export (CMYK documents are now correctly converted to RGB before export)</li>
+                    <li>Fixed broken transparency on EPS → PNG export (white background rect added by Illustrator when opening EPS is now removed before export)</li>
+                    <li>Removed quality slider for EPS/AI → PNG export (PNG is lossless; DPI field remains)</li>
+                </ul>
+            ]]></description>
+            <enclosure
+                url="https://github.com/stephencreate/BatchPress/releases/download/v6.0/BatchPress_v6.0.dmg"
+                sparkle:version="600"
+                sparkle:shortVersionString="6.0"
+                sparkle:edSignature="FILL_IN_AFTER_SIGNING_DMG"
+                type="application/octet-stream"
+            />
+        </item>
+
+        <!-- VERSION 5.8 - previous release -->
+        <item>
+            <title>BatchPress 5.8</title>
+            <sparkle:releaseNotesLink>https://batchpress.carrd.co</sparkle:releaseNotesLink>
+            <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
+            <sparkle:version>580</sparkle:version>
+            <sparkle:shortVersionString>5.8</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+                <h3>What's new in 5.8</h3>
+                <ul>
+                    <li>Fixed the filename suffix being applied twice when exporting from Photoshop (PSD to JPEG, PNG, TIFF or PDF)</li>
+                    <li>You can now paste (Cmd+V) into the licence key box, and key entry is more forgiving of stray spaces or dashes</li>
+                    <li>Fixed the update check offering the version you already have installed</li>
+                </ul>
+            ]]></description>
+            <enclosure
+                url="https://github.com/stephencreate/BatchPress/releases/download/v5.8/BatchPress_v5.8.dmg"
+                sparkle:version="580"
+                sparkle:shortVersionString="5.8"
+                sparkle:edSignature="FILL_IN_AFTER_SIGNING_DMG"
+                type="application/octet-stream"
+            />
+        </item>
+
+        <!-- VERSION 5.7 - previous release -->
+        <item>
+            <title>BatchPress 5.7</title>
+            <sparkle:releaseNotesLink>https://batchpress.carrd.co</sparkle:releaseNotesLink>
+            <pubDate>Sat, 19 Sep 2026 00:00:00 +0000</pubDate>
+            <sparkle:version>570</sparkle:version>
+            <sparkle:shortVersionString>5.7</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+                <h3>What's new in 5.7</h3>
+                <ul>
+                    <li>Full Adobe Illustrator (.ai) and EPS support - batch export to JPEG or PNG, including automatic per-artboard export for multi-artboard files</li>
+                    <li>New custom filename suffix field - add your own suffix to every exported filename, across all formats</li>
+                    <li>Fixed a range of Illustrator export reliability issues: file paths with colons or special characters, filenames with spaces being altered on export, and export timing/verification accuracy</li>
+                    <li>Switched to a new app icon</li>
+                    <li>Purchase link now points to batchpress.carrd.co</li>
+                    <li>Various UI and stability fixes</li>
+                </ul>
+            ]]></description>
+            <enclosure
+                url="https://github.com/stephencreate/BatchPress/releases/download/v5.7/BatchPress_v5.7.dmg"
+                sparkle:version="570"
+                sparkle:shortVersionString="5.7"
+                sparkle:edSignature="FILL_IN_AFTER_SIGNING_DMG"
+                type="application/octet-stream"
+            />
+        </item>
+
+        <!-- VERSION 5.6 - previous release -->
+        <item>
+            <title>BatchPress 5.6</title>
+            <sparkle:releaseNotesLink>https://batchpress.carrd.co</sparkle:releaseNotesLink>
+            <pubDate>Tue, 14 Jul 2026 00:00:00 +0000</pubDate>
+            <sparkle:version>560</sparkle:version>
+            <sparkle:shortVersionString>5.6</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+                <h3>What's new in 5.6</h3>
+                <ul>
+                    <li>Added Adobe Illustrator (.ai) support - batch export to JPEG or PNG with dedicated quality, DPI, color mode, and transparent-background settings</li>
+                    <li>Fixed a layout bug where the RGB/CMYK toggle overlapped the DPI field in the InDesign JPEG/PNG export settings</li>
+                </ul>
+            ]]></description>
+            <enclosure
+                url="https://github.com/stephencreate/BatchPress/releases/download/v5.6/BatchPress_v5.6.dmg"
+                sparkle:version="560"
+                sparkle:shortVersionString="5.6"
+                sparkle:edSignature="FILL_IN_AFTER_SIGNING_DMG"
+                type="application/octet-stream"
+            />
+        </item>
+
+        <!-- VERSION 5.5 - previous release -->
+        <item>
+            <title>BatchPress 5.5</title>
+            <sparkle:releaseNotesLink>https://batchpress.carrd.co</sparkle:releaseNotesLink>
+            <pubDate>Tue, 07 Jul 2026 00:00:00 +0000</pubDate>
+            <sparkle:version>550</sparkle:version>
+            <sparkle:shortVersionString>5.5</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+                <h3>What's new in 5.5</h3>
+                <ul>
+                    <li>Real Liquid Glass on buttons and dropdowns (macOS 26+), with the previous flat style still used automatically on older macOS versions</li>
+                    <li>UI polish: fixed button/dropdown centering, tidied PSD settings spacing</li>
+                </ul>
+            ]]></description>
+            <enclosure
+                url="https://github.com/stephencreate/BatchPress/releases/download/v5.5/BatchPress_v5.5.dmg"
+                sparkle:version="550"
+                sparkle:shortVersionString="5.5"
+                sparkle:edSignature="FILL_IN_AFTER_SIGNING_DMG"
+                type="application/octet-stream"
+            />
+        </item>
+
+        <!-- VERSION 5.3 - previous release -->
+        <item>
+            <title>BatchPress 5.3</title>
+            <sparkle:releaseNotesLink>https://batchpress.carrd.co</sparkle:releaseNotesLink>
+            <pubDate>Wed, 02 Jul 2026 00:00:00 +0000</pubDate>
+            <sparkle:version>530</sparkle:version>
+            <sparkle:shortVersionString>5.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+                <h3>What's new in 5.3</h3>
+                <ul>
+                    <li>Package button — batch collect InDesign files with all links and fonts into folders</li>
+                    <li>Package button only appears in InDesign mode</li>
+                </ul>
+            ]]></description>
+            <enclosure
+                url="https://github.com/stephencreate/BatchPress/releases/download/v5.3/BatchPress_v5.3.dmg"
+                sparkle:version="530"
+                sparkle:shortVersionString="5.3"
+                type="application/octet-stream"
+            />
+        </item>
+
+        <!-- VERSION 5.1 - previous release -->
+        <item>
+            <title>BatchPress 5.1</title>
+            <sparkle:releaseNotesLink>https://batchpress.carrd.co</sparkle:releaseNotesLink>
+            <pubDate>Wed, 02 Jul 2026 00:00:00 +0000</pubDate>
+            <sparkle:version>510</sparkle:version>
+            <sparkle:shortVersionString>5.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <enclosure
+                url="https://github.com/stephencreate/BatchPress/releases/download/v5.1/BatchPress_v5.1.dmg"
+                sparkle:version="510"
+                sparkle:shortVersionString="5.1"
+                type="application/octet-stream"
+            />
+        </item>
+
+        <!-- VERSION 5.0 - previous release -->
+        <item>
+            <title>BatchPress 5.0</title>
+            <sparkle:releaseNotesLink>https://batchpress.carrd.co</sparkle:releaseNotesLink>
+            <pubDate>Wed, 02 Jul 2026 00:00:00 +0000</pubDate>
+            <sparkle:version>500</sparkle:version>
+            <sparkle:shortVersionString>5.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <enclosure
+                url="https://github.com/stephencreate/BatchPress/releases/download/v5.0/BatchPress_v5.0.dmg"
+                sparkle:version="500"
+                sparkle:shortVersionString="5.0"
+                type="application/octet-stream"
+            />
+        </item>
+
+    </channel>
+</rss>
