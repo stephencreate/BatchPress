@@ -6,8 +6,6 @@
 
 **Batch export Adobe InDesign, Photoshop, and Illustrator files — fast, headless, and without the clicks.**
 
-<img src="https://raw.githubusercontent.com/stephencreate/BatchPress/main/Resources/readme_hero.png" width="340" alt="BatchPress"/>
-
 [![Version](https://img.shields.io/badge/version-6.2-orange)](#)
 [![Platform](https://img.shields.io/badge/platform-macOS%2013%2B-lightgrey)](#)
 [![License](https://img.shields.io/badge/licence-Commercial-orange)](#)
