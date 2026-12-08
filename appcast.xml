@@ -6,7 +6,7 @@
         <description>BatchPress update feed</description>
         <language>en</language>
 
-        <!-- VERSION 6.1 - current release -->
+        <!-- VERSION 0 - previous release -->
         <item>
             <title>BatchPress 6.1</title>
             <sparkle:releaseNotesLink>https://batchpress.carrd.co</sparkle:releaseNotesLink>
@@ -31,8 +31,7 @@
                 sparkle:version="610"
                 sparkle:shortVersionString="6.1"
                 type="application/octet-stream"
-                sparkle:edSignature="PLACEHOLDER_SIGN_v61"
-                length="0"/>
+                length="4317696"/>
         </item>
 
         <!-- VERSION 6.0 - previous release -->
