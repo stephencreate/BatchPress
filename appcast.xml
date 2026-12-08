@@ -6,7 +6,29 @@
         <description>BatchPress update feed</description>
         <language>en</language>
 
-        <!-- VERSION 0 - previous release -->
+        <!-- VERSION 6.2 - current release -->
+        <item>
+            <title>BatchPress 6.2</title>
+            <sparkle:releaseNotesLink>https://batchpress.carrd.co</sparkle:releaseNotesLink>
+            <pubDate>Tue, 08 Dec 2026 10:00:00 +0000</pubDate>
+            <sparkle:version>620</sparkle:version>
+            <sparkle:shortVersionString>6.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+                <h3>What's new in 6.2</h3>
+                <ul>
+                    <li>Fixed InDesign PDF export failing with "Expected end of line but found 'script'" error (-2741) — exports now work reliably across all InDesign versions (2019–2026+)</li>
+                </ul>
+            ]]></description>
+            <enclosure
+                url="https://github.com/stephencreate/BatchPress/releases/download/v6.2/BatchPress_v6.2.dmg"
+                sparkle:version="620"
+                sparkle:shortVersionString="6.2"
+                type="application/octet-stream"
+                length="4317696"/>
+        </item>
+
+        <!-- VERSION 6.1 - previous release -->
         <item>
             <title>BatchPress 6.1</title>
             <sparkle:releaseNotesLink>https://batchpress.carrd.co</sparkle:releaseNotesLink>
@@ -56,9 +78,7 @@
                 url="https://github.com/stephencreate/BatchPress/releases/download/v6.0/BatchPress_v6.0.dmg"
                 sparkle:version="600"
                 sparkle:shortVersionString="6.0"
-                sparkle:edSignature="FILL_IN_AFTER_SIGNING_DMG"
-                type="application/octet-stream"
-            />
+                type="application/octet-stream"/>
         </item>
 
         <!-- VERSION 5.8 - previous release -->
@@ -81,9 +101,7 @@
                 url="https://github.com/stephencreate/BatchPress/releases/download/v5.8/BatchPress_v5.8.dmg"
                 sparkle:version="580"
                 sparkle:shortVersionString="5.8"
-                sparkle:edSignature="FILL_IN_AFTER_SIGNING_DMG"
-                type="application/octet-stream"
-            />
+                type="application/octet-stream"/>
         </item>
 
         <!-- VERSION 5.7 - previous release -->
@@ -109,9 +127,7 @@
                 url="https://github.com/stephencreate/BatchPress/releases/download/v5.7/BatchPress_v5.7.dmg"
                 sparkle:version="570"
                 sparkle:shortVersionString="5.7"
-                sparkle:edSignature="FILL_IN_AFTER_SIGNING_DMG"
-                type="application/octet-stream"
-            />
+                type="application/octet-stream"/>
         </item>
 
         <!-- VERSION 5.6 - previous release -->
@@ -133,9 +149,7 @@
                 url="https://github.com/stephencreate/BatchPress/releases/download/v5.6/BatchPress_v5.6.dmg"
                 sparkle:version="560"
                 sparkle:shortVersionString="5.6"
-                sparkle:edSignature="FILL_IN_AFTER_SIGNING_DMG"
-                type="application/octet-stream"
-            />
+                type="application/octet-stream"/>
         </item>
 
         <!-- VERSION 5.5 - previous release -->
@@ -157,9 +171,7 @@
                 url="https://github.com/stephencreate/BatchPress/releases/download/v5.5/BatchPress_v5.5.dmg"
                 sparkle:version="550"
                 sparkle:shortVersionString="5.5"
-                sparkle:edSignature="FILL_IN_AFTER_SIGNING_DMG"
-                type="application/octet-stream"
-            />
+                type="application/octet-stream"/>
         </item>
 
         <!-- VERSION 5.3 - previous release -->
@@ -181,8 +193,7 @@
                 url="https://github.com/stephencreate/BatchPress/releases/download/v5.3/BatchPress_v5.3.dmg"
                 sparkle:version="530"
                 sparkle:shortVersionString="5.3"
-                type="application/octet-stream"
-            />
+                type="application/octet-stream"/>
         </item>
 
         <!-- VERSION 5.1 - previous release -->
@@ -197,8 +208,7 @@
                 url="https://github.com/stephencreate/BatchPress/releases/download/v5.1/BatchPress_v5.1.dmg"
                 sparkle:version="510"
                 sparkle:shortVersionString="5.1"
-                type="application/octet-stream"
-            />
+                type="application/octet-stream"/>
         </item>
 
         <!-- VERSION 5.0 - previous release -->
@@ -213,8 +223,7 @@
                 url="https://github.com/stephencreate/BatchPress/releases/download/v5.0/BatchPress_v5.0.dmg"
                 sparkle:version="500"
                 sparkle:shortVersionString="5.0"
-                type="application/octet-stream"
-            />
+                type="application/octet-stream"/>
         </item>
 
     </channel>
