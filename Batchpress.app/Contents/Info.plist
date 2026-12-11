@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleName</key><string>BatchPress</string>
+    <key>CFBundleDisplayName</key><string>BatchPress</string>
+    <key>CFBundleIdentifier</key><string>com.stephenunderwood.batchpress</string>
+    <key>CFBundleVersion</key><string>0</string>
+    <key>CFBundleShortVersionString</key><string>6.4</string>
+    <key>CFBundleExecutable</key><string>Batchpress</string>
+    <key>CFBundlePackageType</key><string>APPL</string>
+    <key>CFBundleIconFile</key><string>AppIcon</string>
+    <key>CFBundleIconName</key><string>AppIcon</string>
+    <key>NSHighResolutionCapable</key><true/>
+    <key>NSPrincipalClass</key><string>NSApplication</string>
+    <key>NSHumanReadableCopyright</key><string>Copyright 2026 Stephen Underwood. All rights reserved.</string>
+    <key>NSAppleEventsUsageDescription</key><string>BatchPress needs to control Adobe InDesign, Photoshop, and Illustrator to run export scripts.</string>
+    <key>NSAppleScriptEnabled</key><true/>
+    <key>LSMinimumSystemVersion</key><string>13.0</string>
+    <key>LSApplicationCategoryType</key><string>public.app-category.productivity</string>
+    <key>NSSupportsAutomaticGraphicsSwitching</key><true/>
+    <key>SUFeedURL</key><string>https://raw.githubusercontent.com/stephencreate/batchpress-releases/main/appcast.xml</string>
+</dict>
+</plist>
