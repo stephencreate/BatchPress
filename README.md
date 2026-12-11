@@ -6,7 +6,7 @@
 
 **Batch export Adobe InDesign, Photoshop, and Illustrator files — fast, headless, and without the clicks.**
 
-[![Version](https://img.shields.io/badge/version-6.3-orange)](#)
+[![Version](https://img.shields.io/badge/version-6.4-orange)](#)
 [![Platform](https://img.shields.io/badge/platform-macOS%2013%2B-lightgrey)](#)
 [![License](https://img.shields.io/badge/licence-Commercial-orange)](#)
 

@@ -6,7 +6,31 @@
         <description>BatchPress update feed</description>
         <language>en</language>
 
-        <!-- VERSION 6.3 - current release -->
+        <!-- VERSION 6.4 - current release -->
+        <item>
+            <title>BatchPress 6.4</title>
+            <sparkle:releaseNotesLink>https://batchpress.carrd.co</sparkle:releaseNotesLink>
+            <pubDate>Fri, 11 Dec 2026 15:30:00 +0000</pubDate>
+            <sparkle:version>640</sparkle:version>
+            <sparkle:shortVersionString>6.4</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+                <h3>What's new in 6.4</h3>
+                <ul>
+                    <li>InDesign 2027 crash recovery — if InDesign quits unexpectedly during an export, BatchPress now relaunches it and carries on with the remaining files instead of stopping</li>
+                    <li>InDesign files are now exported one at a time, with live "Exporting 3 of 12" progress, so a crash only affects the file in flight</li>
+                    <li>The "Update links" checkbox now actually controls link updating (it was previously always on)</li>
+                </ul>
+            ]]></description>
+            <enclosure
+                url="https://github.com/stephencreate/BatchPress/releases/download/v6.4/BatchPress_v6.4.dmg"
+                sparkle:version="640"
+                sparkle:shortVersionString="6.4"
+                type="application/octet-stream"
+                length="4317696"/>
+        </item>
+
+        <!-- VERSION 6.3 - previous release -->
         <item>
             <title>BatchPress 6.3</title>
             <sparkle:releaseNotesLink>https://batchpress.carrd.co</sparkle:releaseNotesLink>
