@@ -6,7 +6,31 @@
         <description>BatchPress update feed</description>
         <language>en</language>
 
-        <!-- VERSION 6.4 - current release -->
+        <!-- VERSION 6.5 - current release -->
+        <item>
+            <title>BatchPress 6.5</title>
+            <sparkle:releaseNotesLink>https://batchpress.carrd.co</sparkle:releaseNotesLink>
+            <pubDate>Tue, 15 Dec 2026 11:00:00 +0000</pubDate>
+            <sparkle:version>650</sparkle:version>
+            <sparkle:shortVersionString>6.5</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+                <h3>What's new in 6.5</h3>
+                <ul>
+                    <li>Photoshop JPEG export: unticking "Keep metadata" now strips all hidden metadata, not just the colour profile — exported JPEGs can be several hundred KB smaller</li>
+                    <li>Photoshop JPEG export: the hidden "document ancestors" list (which can bloat files by hundreds of KB) is now always removed</li>
+                    <li>Fixed CMYK JPEG export from Photoshop — files chosen as CMYK were being saved as RGB</li>
+                </ul>
+            ]]></description>
+            <enclosure
+                url="https://github.com/stephencreate/BatchPress/releases/download/v6.5/BatchPress_v6.5.dmg"
+                sparkle:version="650"
+                sparkle:shortVersionString="6.5"
+                type="application/octet-stream"
+                length="4317696"/>
+        </item>
+
+        <!-- VERSION 6.4 - previous release -->
         <item>
             <title>BatchPress 6.4</title>
             <sparkle:releaseNotesLink>https://batchpress.carrd.co</sparkle:releaseNotesLink>
