@@ -6,7 +6,7 @@
 
 **Batch export Adobe InDesign, Photoshop, and Illustrator files — fast, headless, and without the clicks.**
 
-[![Version](https://img.shields.io/badge/version-6.5-orange)](#)
+[![Version](https://img.shields.io/badge/version-6.7-orange)](#)
 [![Platform](https://img.shields.io/badge/platform-macOS%2013%2B-lightgrey)](#)
 [![License](https://img.shields.io/badge/licence-Commercial-orange)](#)
 
@@ -28,6 +28,7 @@ Built specifically for print and production workflows where exporting dozens or 
 
 - **Batch export InDesign files** to PDF (using your own saved PDF presets), JPEG, or PNG
 - **Batch export Photoshop files** to JPEG, PNG, TIFF, or PDF
+- **Max file size for Photoshop JPEGs** — set a target in KB and BatchPress lowers the quality per file just enough to fit
 - **Batch export Illustrator files** (`.ai` and `.eps`) to JPEG or PNG, including automatic per-artboard export for multi-artboard documents
 - **Custom filename suffix** — add your own suffix to every exported filename in a batch, across all formats
 - **Headless operation** — launches Adobe apps automatically if not already running, runs scripts silently, and returns BatchPress to the front when done

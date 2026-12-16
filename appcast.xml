@@ -6,7 +6,52 @@
         <description>BatchPress update feed</description>
         <language>en</language>
 
-        <!-- VERSION 6.5 - current release -->
+        <!-- VERSION 6.7 - current release -->
+        <item>
+            <title>BatchPress 6.7</title>
+            <sparkle:releaseNotesLink>https://batchpress.carrd.co</sparkle:releaseNotesLink>
+            <pubDate>Wed, 16 Dec 2026 11:00:00 +0000</pubDate>
+            <sparkle:version>670</sparkle:version>
+            <sparkle:shortVersionString>6.7</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+                <h3>What's new in 6.7</h3>
+                <ul>
+                    <li>Fixed the Suffix box — properly rounded pill shape, text no longer clipped at the start, and it no longer starts selected/highlighted in blue on launch (same text padding fix applied to the DPI, output folder and licence key boxes)</li>
+                    <li>New "Max file size" box for Photoshop JPEG export — enter a target in KB and BatchPress lowers the quality for each file only as far as needed to fit, and logs the final size and quality used</li>
+                </ul>
+            ]]></description>
+            <enclosure
+                url="https://github.com/stephencreate/BatchPress/releases/download/v6.7/BatchPress_v6.7.dmg"
+                sparkle:version="670"
+                sparkle:shortVersionString="6.7"
+                type="application/octet-stream"
+                length="4317696"/>
+        </item>
+
+        <!-- VERSION 6.6 - previous release -->
+        <item>
+            <title>BatchPress 6.6</title>
+            <sparkle:releaseNotesLink>https://batchpress.carrd.co</sparkle:releaseNotesLink>
+            <pubDate>Tue, 15 Dec 2026 13:00:00 +0000</pubDate>
+            <sparkle:version>660</sparkle:version>
+            <sparkle:shortVersionString>6.6</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+                <h3>What's new in 6.6</h3>
+                <ul>
+                    <li>Fixed Illustrator JPEG and PNG export reporting 72 dpi in Photoshop regardless of the DPI chosen — exported files now carry the correct DPI</li>
+                </ul>
+            ]]></description>
+            <enclosure
+                url="https://github.com/stephencreate/BatchPress/releases/download/v6.6/BatchPress_v6.6.dmg"
+                sparkle:version="660"
+                sparkle:shortVersionString="6.6"
+                type="application/octet-stream"
+                length="4317696"/>
+        </item>
+
+        <!-- VERSION 6.5 - previous release -->
         <item>
             <title>BatchPress 6.5</title>
             <sparkle:releaseNotesLink>https://batchpress.carrd.co</sparkle:releaseNotesLink>
